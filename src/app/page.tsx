@@ -2,6 +2,8 @@ import { Navbar } from "@/components/layout/Navbar";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { ExperienceSection } from "@/components/sections/ExperienceSection";
 import { ProjectsSection } from "@/components/sections/ProjectsSection";
+import { SkillsSection } from "@/components/sections/SkillsSection";
+import { Footer } from "@/components/layout/Footer";
 
 export default function Home() {
   return (
@@ -11,17 +13,9 @@ export default function Home() {
         <HeroSection />
         <ExperienceSection />
         <ProjectsSection />
-
-        {/* Placeholder for Tahap 4 sections */}
-        <section
-          id="arsenal"
-          className="max-w-6xl mx-auto px-4 sm:px-6 py-12 border-t-[2.5px] border-[var(--ink)]"
-        >
-          <div className="comic-panel p-6 text-center font-mono text-sm text-[var(--ink-muted)]">
-            Tech Arsenal & Den Den Mushi Contact — coming in Tahap 4
-          </div>
-        </section>
+        <SkillsSection />
       </main>
+      <Footer />
     </div>
   );
 }

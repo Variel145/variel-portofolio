@@ -182,3 +182,4 @@ export function CaseStudyView({ project }: { project: ProjectItem }) {
     </article>
   );
 }
+

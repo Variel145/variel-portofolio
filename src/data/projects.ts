@@ -303,3 +303,4 @@ export const projectsList: ProjectItem[] = [
 export function getProjectBySlug(slug: string): ProjectItem | undefined {
   return projectsList.find((project) => project.slug === slug);
 }
+

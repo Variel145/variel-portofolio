@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
 import { CaseStudyView } from "@/components/sections/CaseStudyView";
 import { getProjectBySlug, projectsList } from "@/data/projects";
 
@@ -48,6 +49,8 @@ export default async function ProjectCaseStudyPage({
       <main className="flex-1">
         <CaseStudyView project={project} />
       </main>
+      <Footer />
     </div>
   );
 }
+

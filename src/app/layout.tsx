@@ -20,6 +20,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://variel-portfolio.vercel.app"
+  ),
   title: "Variel Marasi Sirait — Data Science, Backend & Full Stack Portfolio",
   description:
     "Comic-themed engineering portfolio of Variel Marasi Sirait: 7th-semester Information Systems student at Universitas Amikom Yogyakarta and Backend Developer intern at Disnaker Sleman.",
