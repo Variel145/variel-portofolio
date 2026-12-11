@@ -1,26 +1,82 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-paper: #faf8f5;
+  --bg-panel: #ffffff;
+  --ink: #111111;
+  --ink-muted: #4b5563;
+  --spider-red: #e23636;
+  --spider-blue: #0057b8;
+  --bounty-gold: #f4b41a;
+  --shadow-ink: #111111;
+  --halftone-dot: rgba(17, 17, 17, 0.08);
+}
+
+[data-theme="spider-noir"] {
+  --bg-paper: #0d0f14;
+  --bg-panel: #161a23;
+  --ink: #eaeaea;
+  --ink-muted: #9ca3af;
+  --spider-red: #ff4747;
+  --spider-blue: #3b82f6;
+  --bounty-gold: #fbbf24;
+  --shadow-ink: #e23636;
+  --halftone-dot: rgba(234, 234, 234, 0.08);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--bg-paper);
+  --color-panel: var(--bg-panel);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-spider-red: var(--spider-red);
+  --color-spider-blue: var(--spider-blue);
+  --color-bounty-gold: var(--bounty-gold);
+  --font-display: var(--font-bangers);
+  --font-sans: var(--font-jakarta);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-paper);
+  color: var(--ink);
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.comic-panel {
+  background-color: var(--bg-panel);
+  border: 2.5px solid var(--ink);
+  box-shadow: 4px 4px 0px var(--shadow-ink);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.comic-panel-hover:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px var(--shadow-ink);
+}
+
+.comic-btn {
+  border: 2.5px solid var(--ink);
+  box-shadow: 3px 3px 0px var(--shadow-ink);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.comic-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px var(--shadow-ink);
+}
+
+.comic-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px var(--shadow-ink);
+}
+
+.halftone-bg {
+  background-image: radial-gradient(var(--halftone-dot) 1.25px, transparent 1.25px);
+  background-size: 12px 12px;
 }
