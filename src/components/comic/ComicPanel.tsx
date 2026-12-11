@@ -28,3 +28,4 @@ export function ComicPanel({
     </motion.div>
   );
 }
+
